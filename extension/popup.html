@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TurnScribe</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="icons/icon48.png" width="32" height="32" alt="">TurnScribe</div>
+    <div class="source"><span aria-hidden="true"></span> Google Meet</div>
+  </header>
+  <main>
+    <section class="capture-card" id="capture-card" data-mode="idle" aria-labelledby="heading">
+      <div class="card-top">
+        <p class="status"><span class="signal" aria-hidden="true"></span><span id="state-label">Connecting</span></p>
+        <p class="room" id="room" hidden></p>
+      </div>
+      <div class="waveform" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <h1 id="heading">Checking this tab…</h1>
+      <p class="hint" id="hint"></p>
+      <div class="meter" id="meter" hidden><span id="count"></span><time id="elapsed"></time></div>
+    </section>
+    <div class="actions" id="actions" hidden>
+      <button id="capture" class="button primary" hidden><span class="capture-icon" aria-hidden="true"></span><span id="capture-label">Start capture</span></button>
+      <button id="export" class="button secondary" hidden>Download .txt</button>
+    </div>
+    <p role="status" id="notice" class="notice" hidden></p>
+    <details id="archive" class="archive">
+      <summary><span class="archive-icon" aria-hidden="true"></span><span>Saved transcripts</span><span class="chevron" aria-hidden="true"></span></summary>
+      <div class="archive-body">
+        <p class="archive-hint">Drafts expire 24 hours after their last update.</p>
+        <ul id="drafts"></ul>
+      </div>
+    </details>
+  </main>
+  <footer><span class="lock" aria-hidden="true"></span> Stored on this device</footer>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

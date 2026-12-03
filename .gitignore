@@ -1,0 +1,6 @@
+.DS_Store
+*.zip
+*.log
+TurnScribe-*.txt
+meet-transcript-*.txt
+gMeetTranscriptCapture/
